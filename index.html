@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand" id="nav-brand">My Portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="https://www.pexels.com/download/video/33277843/" type="video/mp4">
+        </video>
+        <div class="container">
+            <div class="hero-content">
+                <h1 id="hero-title">Welcome to My Portfolio</h1>
+                <p id="hero-subtitle">Hi! I'm a creative developer passionate about building amazing things.</p>
+                <a href="#projects" class="btn">View My Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p id="about-bio">I'm a passionate developer with a love for creating beautiful and functional
+                        websites. With expertise in HTML, CSS, and JavaScript, I enjoy bringing ideas to life through
+                        code.</p>
+                </div>
+                <div class="skills">
+                    <h3>Skills</h3>
+                    <ul id="skills-list">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Responsive Design</li>
+                        <li>Web Development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="projects-grid" id="projects-grid">
+                <!-- Projects will be loaded from portfolio-data.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p id="contact-text">Feel free to reach out to me for any inquiries or collaborations.</p>
+            <div class="contact-info" id="contact-info">
+                <a href="mailto:your.email@example.com" class="contact-link">Email Me</a>
+                <!-- <a href="https://linkedin.com" class="contact-link">LinkedIn</a>
+                <a href="https://github.com" class="contact-link">GitHub</a> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 My Portfolio. All rights reserved.</p>
+        </div>
+    </footer> -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>

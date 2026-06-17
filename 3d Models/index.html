@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Models - My Portfolio</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .project-page {
+            padding: 60px 0;
+        }
+
+        .breadcrumb {
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+            color: var(--muted-color);
+        }
+
+        .breadcrumb a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .project-page h1 {
+            text-align: center;
+            font-size: 2.6rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(90deg, var(--primary-color), #ffffff, var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .project-page>p {
+            text-align: center;
+            color: var(--muted-color);
+            margin-bottom: 2rem;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .gallery-item {
+            background: linear-gradient(180deg, rgba(15, 27, 45, 0.95), rgba(7, 17, 31, 0.95));
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            border-color: rgba(0, 229, 255, 0.6);
+            box-shadow: 0 28px 60px rgba(0, 229, 255, 0.18);
+        }
+
+        .gallery-item-image {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, rgba(0, 229, 255, 0.28), rgba(124, 58, 237, 0.28));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .gallery-item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: saturate(1.08) contrast(1.04);
+        }
+
+        .gallery-item-info {
+            padding: 1.5rem;
+        }
+
+        .gallery-item-info h4 {
+            color: var(--text-color);
+            margin-bottom: 0.5rem;
+            font-size: 1.35rem;
+        }
+
+        .gallery-item-info p {
+            color: var(--muted-color);
+            line-height: 1.7;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand"><a href="../index.html"
+                    style="color: var(--primary-color); text-decoration: none;">My Portfolio</a></div>
+            <ul class="nav-menu">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Page -->
+    <section class="project-page">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / 3D Models
+            </div>
+
+            <h1>3D Models & Digital Assets</h1>
+            <p>High-quality 3D models including characters, vehicles, and futuristic designs.</p>
+
+            <div class="gallery">
+                <div class="gallery-item">
+                    <div class="gallery-item-image">
+                        <img src="Car.png" alt="Car Model" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="gallery-item-info">
+                        <h4>Futuristic Car</h4>
+                        <p>Detailed 3D vehicle model with advanced rendering</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-item-image">
+                        <img src="Character.jpeg" alt="Character Model"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="gallery-item-info">
+                        <h4>Character Design</h4>
+                        <p>Professional character model with texturing</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-item-image">
+                        <img src="Ring.jpeg" alt="Ring Design" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="gallery-item-info">
+                        <h4>Jewelry Model</h4>
+                        <p>Detailed 3D ring design with high-res textures</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-item-image">
+                        <img src="Spaceship.jpeg" alt="Spaceship" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="gallery-item-info">
+                        <h4>Spacecraft</h4>
+                        <p>Sci-fi spaceship with complex geometry</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-item-image">
+                        <img src="Spaceship Interior.jpeg" alt="Spaceship Interior"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="gallery-item-info">
+                        <h4>Interior Design</h4>
+                        <p>Detailed spaceship cabin and corridors</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="../index.html#projects" class="btn">Back to Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 My Portfolio. All rights reserved.</p>
+        </div>
+    </footer> -->
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

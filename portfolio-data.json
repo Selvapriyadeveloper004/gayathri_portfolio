@@ -1,0 +1,110 @@
+{
+  "personalInfo": {
+    "name": "P.GAYATHRI",
+    "title": "Creative 2D & 3D Designer",
+    "bio": "I am P. Gayathri, currently pursuing an M.Sc. in Game Art and Animation (2024–2026) at Dr. M.G.R. Educational and Research Institute. I am passionate about creating engaging visual experiences through 2D design, 3D modeling, and VR development. I have completed various projects involving graphic design, 3D asset creation, texturing, rendering, lighting, and immersive virtual reality environments. I am proficient in industry-standard tools such as Adobe Photoshop, Adobe Illustrator, Autodesk Maya, Canva, Unreal Engine, and Substance Painter. With a strong creative mindset and attention to detail, I enjoy transforming ideas into visually appealing and interactive digital experiences while continuously developing my skills in game art, animation, and emerging technologies",
+    "email": "[gayathrigayu0016@gmail.com]",
+    "linkedin": "https://linkedin.com",
+    "github": "https://github.com"
+  },
+  "skills": [
+    "2D Graphic Design",
+    "3D Modeling",
+    "3D Texturing",
+    "VR Environment Development",
+    "Lighting & Rendering",
+    "Material Creation",
+    "Game Asset Design",
+    "Environment Design"
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "2D Design",
+      "description": "Professional 2D design work including Canva, Illustrator, and Photoshop projects",
+      "category": "2D",
+      "image": "assets/2d-design.png",
+      "subcategories": [
+        {
+          "name": "Canva",
+          "description": "Quick design projects"
+        },
+        {
+          "name": "Illustrator",
+          "description": "Vector graphics and illustrations"
+        },
+        {
+          "name": "Photoshop",
+          "description": "Photo editing and digital art"
+        }
+      ],
+      "link": "2D/index.html"
+    },
+    {
+      "id": 2,
+      "title": "3D Models",
+      "description": "High-quality 3D models including characters, vehicles, and futuristic designs",
+      "category": "3D",
+      "image": "assets/3d-models.png",
+      "models": [
+        {
+          "name": "Car Model",
+          "file": "3d Models/Car.png"
+        },
+        {
+          "name": "Character Model",
+          "file": "3d Models/Character.jpeg"
+        },
+        {
+          "name": "Ring Design",
+          "file": "3d Models/Ring.jpeg"
+        },
+        {
+          "name": "Spaceship",
+          "file": "3d Models/Spaceship.jpeg"
+        },
+        {
+          "name": "Spaceship Interior",
+          "file": "3d Models/Spaceship Interior.jpeg"
+        }
+      ],
+      "link": "3d Models/index.html"
+    },
+    {
+      "id": 3,
+      "title": "Level Design",
+      "description": "Immersive environment and game level designs",
+      "category": "Design",
+      "image": "assets/level-design.png",
+      "environments": [
+        {
+          "name": "Cafe Environment",
+          "description": "Cozy cafe level design"
+        },
+        {
+          "name": "Game Environment",
+          "description": "Interactive game environment"
+        }
+      ],
+      "link": "Level Design/index.html"
+    },
+    {
+      "id": 4,
+      "title": "VR Experience",
+      "description": "Virtual Reality projects and interactive experiences",
+      "category": "VR",
+      "image": "assets/vr-experience.png",
+      "videos": [
+        {
+          "name": "VR Menu",
+          "file": "VR/Menu.mp4"
+        },
+        {
+          "name": "VR Preview",
+          "file": "VR/VR Preview.mp4"
+        }
+      ],
+      "link": "VR/index.html"
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Design - My Portfolio</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .project-page {
+            padding: 60px 0;
+        }
+
+        .breadcrumb {
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+        }
+
+        .breadcrumb a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .subcategory {
+            margin-bottom: 3rem;
+        }
+
+        .subcategory h3 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .gallery-item {
+            background: var(--light-color);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .gallery-item-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            overflow: hidden;
+        }
+
+        .gallery-item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            cursor: pointer;
+        }
+
+        .subcategory h4 {
+            color: var(--secondary-color);
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .gallery-item-info {
+            padding: 1.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand"><a href="../index.html"
+                    style="color: var(--primary-color); text-decoration: none;">My Portfolio</a></div>
+            <ul class="nav-menu">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Page -->
+    <section class="project-page">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / 2D Design
+            </div>
+
+            <h1>2D Design Projects</h1>
+            <p>Explore my 2D design work across various platforms and tools.</p>
+
+            <!-- Canva Projects -->
+            <div class="subcategory">
+                <h3>Canva Designs</h3>
+                <p>Quick design projects and graphics created with Canva</p>
+
+                <h4>Menu Card Designs</h4>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Menu card/HAPPY SPOT MENU_page-0001.jpg"
+                                alt="Menu"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Menu Page 1</h4>
+                            <p>Happy Spot Menu</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Menu card/HAPPY SPOT MENU_page-0002.jpg"
+                                alt="Menu"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Menu Page 2</h4>
+                            <p>Happy Spot Menu</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Menu card/HAPPY SPOT MENU_page-0003.jpg"
+                                alt="Menu"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Menu Page 3</h4>
+                            <p>Happy Spot Menu</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Menu card/HAPPY SPOT MENU_page-0004.jpg"
+                                alt="Menu"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Menu Page 4</h4>
+                            <p>Happy Spot Menu</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Menu card/HAPPY SPOT MENU_page-0005.jpg"
+                                alt="Menu"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Menu Page 5</h4>
+                            <p>Happy Spot Menu</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Menu card/HAPPY SPOT MENU_page-0006.jpg"
+                                alt="Menu"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Menu Page 6</h4>
+                            <p>Happy Spot Menu</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Menu card/HAPPY SPOT MENU_page-0007.jpg"
+                                alt="Menu"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Menu Page 7</h4>
+                            <p>Happy Spot Menu</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Menu card/HAPPY SPOT MENU_page-0008.jpg"
+                                alt="Menu"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Menu Page 8</h4>
+                            <p>Happy Spot Menu</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Menu card/HAPPY SPOT MENU_page-0009.jpg"
+                                alt="Menu"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Menu Page 9</h4>
+                            <p>Happy Spot Menu</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Menu card/HAPPY SPOT MENU_page-0010.jpg"
+                                alt="Menu"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Menu Page 10</h4>
+                            <p>Happy Spot Menu</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Menu card/HAPPY SPOT MENU_page-0011.jpg"
+                                alt="Menu"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Menu Page 11</h4>
+                            <p>Happy Spot Menu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h4>Posters & Social Media</h4>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Posters/Book Your slot.jpg" alt="Poster"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Book Your Slot</h4>
+                            <p>Promotional</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Canva/Posters/Grand Opening.jpg" alt="Poster"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Grand Opening</h4>
+                            <p>Event Poster</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img
+                                src="Canva/Posters/Tour and Travel Agency Instagram Post (1).jpg" alt="Social"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Travel Agency 1</h4>
+                            <p>Instagram Post</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img
+                                src="Canva/Posters/Tour and Travel Agency Instagram Post.jpg" alt="Social"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Travel Agency 2</h4>
+                            <p>Instagram Post</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Illustrator Projects -->
+            <div class="subcategory">
+                <h3>Illustrator Vector Work</h3>
+                <p>Professional vector graphics and illustrations</p>
+
+                <h4>Banner Designs</h4>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Banner/2-7 ft [CMYK] Edited file.jpg"
+                                alt="Banner"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Banner 1</h4>
+                            <p>CMYK Artwork</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Banner/4.5-5 ft [CMYK] Edited file.jpg"
+                                alt="Banner"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Banner 2</h4>
+                            <p>CMYK Artwork</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h4>Logo Designs</h4>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Logo/Untitled-2-01.jpg" alt="Logo"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Logo 1</h4>
+                            <p>Professional Logo</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Logo/Untitled-2-02.jpg" alt="Logo"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Logo 2</h4>
+                            <p>Professional Logo</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Logo/Untitled-2-06.jpg" alt="Logo"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Logo 3</h4>
+                            <p>Professional Logo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h4>Character Art</h4>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Character art 1.jpeg" alt="Character">
+                        </div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Character 1</h4>
+                            <p>Original Design</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Character art 2.jpeg" alt="Character">
+                        </div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Character 2</h4>
+                            <p>Original Design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h4>Instagram Page Designs</h4>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Instapage/1.jpeg" alt="Insta"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Instagram 1</h4>
+                            <p>Social Media</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Instapage/2.jpeg" alt="Insta"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Instagram 2</h4>
+                            <p>Social Media</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Instapage/3.jpeg" alt="Insta"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Instagram 3</h4>
+                            <p>Social Media</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h4>Music App Designs</h4>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Musicapp/1000468648.jpg.jpeg" alt="App">
+                        </div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">App UI 1</h4>
+                            <p>Interface Design</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Musicapp/1000468649.jpg.jpeg" alt="App">
+                        </div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">App UI 2</h4>
+                            <p>Interface Design</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Musicapp/1000468650.jpg.jpeg" alt="App">
+                        </div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">App UI 3</h4>
+                            <p>Interface Design</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Musicapp/1000468651.jpg.jpeg" alt="App">
+                        </div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">App UI 4</h4>
+                            <p>Interface Design</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Illustrator/Musicapp/1000468652.jpg.jpeg" alt="App">
+                        </div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">App UI 5</h4>
+                            <p>Interface Design</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photoshop Projects -->
+            <div class="subcategory">
+                <h3>Photoshop Digital Art</h3>
+                <p>Photo editing and digital art creations</p>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Photoshop/1000468664.jpg.jpeg" alt="Art"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Artwork 1</h4>
+                            <p>Digital Art</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Photoshop/1000468667.jpg.jpeg" alt="Art"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Artwork 2</h4>
+                            <p>Digital Art</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-item-image"><img src="Photoshop/1000468668.jpg.jpeg" alt="Art"></div>
+                        <div class="gallery-item-info">
+                            <h4 style="margin-top: 0; color: var(--dark-color);">Artwork 3</h4>
+                            <p>Digital Art</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="../index.html#projects" class="btn">Back to Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 My Portfolio. All rights reserved.</p>
+        </div>
+    </footer> -->
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
